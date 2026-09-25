@@ -1,0 +1,17 @@
+{
+  "name": "Lifepass",
+  "user": "ubuntu",
+  "install": "echo 'No dependencies to install: Lifepass is a static HTML/CSS/JS site served directly.'",
+  "terminals": [
+    {
+      "name": "static-server",
+      "command": "python3 -m http.server 3000 --bind 0.0.0.0"
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 3000
+    }
+  ]
+}
